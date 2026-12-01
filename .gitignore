@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+salida/
+public/sonido/*.wav
+public/sonido/*.mp3
+.DS_Store
+.env

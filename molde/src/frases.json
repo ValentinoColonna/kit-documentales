@@ -1,0 +1,180 @@
+{
+ "duracion": 103.121,
+ "frases": [
+  {
+   "id": "f01",
+   "texto": "Mil novecientos cincuenta.",
+   "oido": "1950.",
+   "desde": 0.0,
+   "hasta": 1.52
+  },
+  {
+   "id": "f02",
+   "texto": "Un matemático inglés hace una pregunta.",
+   "oido": "Un matemático inglés hace una pregunta.",
+   "desde": 2.49,
+   "hasta": 5.48
+  },
+  {
+   "id": "f03",
+   "texto": "¿Pueden pensar las máquinas?",
+   "oido": "¿Pueden pensar las máquinas?",
+   "desde": 6.29,
+   "hasta": 8.38
+  },
+  {
+   "id": "f04",
+   "texto": "Las máquinas de su época solo hacen cuentas.",
+   "oido": "Las máquinas de su época solo hacen cuentas",
+   "desde": 9.33,
+   "hasta": 12.42
+  },
+  {
+   "id": "f05",
+   "texto": "Y ocupan una habitación entera.",
+   "oido": "y ocupan una habitación entera.",
+   "desde": 12.37,
+   "hasta": 14.98
+  },
+  {
+   "id": "f06",
+   "texto": "Mil novecientos cincuenta y cinco.",
+   "oido": "1955.",
+   "desde": 16.81,
+   "hasta": 17.74
+  },
+  {
+   "id": "f07",
+   "texto": "Cuatro científicos piden plata para estudiar el tema un verano.",
+   "oido": "Cuatro científicos piden plata para estudiar el tema un verano",
+   "desde": 18.89,
+   "hasta": 22.66
+  },
+  {
+   "id": "f08",
+   "texto": "Y le ponen nombre: inteligencia artificial.",
+   "oido": "y le ponen nombre Inteligencia Artificial.",
+   "desde": 22.61,
+   "hasta": 26.38
+  },
+  {
+   "id": "f09",
+   "texto": "Mil novecientos cincuenta y ocho.",
+   "oido": "1958.",
+   "desde": 28.849999999999998,
+   "hasta": 29.58
+  },
+  {
+   "id": "f10",
+   "texto": "La Marina de Estados Unidos presenta una máquina que aprende.",
+   "oido": "La Marina de Estados Unidos presenta una máquina que aprende.",
+   "desde": 30.57,
+   "hasta": 34.7
+  },
+  {
+   "id": "f11",
+   "texto": "Un diario promete que algún día va a caminar, a hablar, y a saber que existe.",
+   "oido": "Un diario promete que algún día va a caminar, a hablar y a saber que existe.",
+   "desde": 35.21,
+   "hasta": 40.6
+  },
+  {
+   "id": "f12",
+   "texto": "No pasa nada de eso.",
+   "oido": "No pasa nada de eso.",
+   "desde": 41.75,
+   "hasta": 43.42
+  },
+  {
+   "id": "f13",
+   "texto": "Mil novecientos setenta y tres. Un informe dice que la inteligencia artificial fracasó.",
+   "oido": "1973. Un informe dice que la Inteligencia Artificial fracasó.",
+   "desde": 44.870000000000005,
+   "hasta": 49.48
+  },
+  {
+   "id": "f14",
+   "texto": "Se corta la plata. Vienen años de silencio.",
+   "oido": "Se corta la plata. Vienen años de silencio.",
+   "desde": 50.010000000000005,
+   "hasta": 53.1
+  },
+  {
+   "id": "f15",
+   "texto": "Mil novecientos noventa y siete. Nueva York.",
+   "oido": "1997. Nueva York.",
+   "desde": 55.09,
+   "hasta": 57.68
+  },
+  {
+   "id": "f16",
+   "texto": "Una computadora de IBM juega contra el campeón del mundo de ajedrez.",
+   "oido": "Una computadora de IBM juega contra el campeón del mundo de ajedrez.",
+   "desde": 58.17,
+   "hasta": 62.34
+  },
+  {
+   "id": "f17",
+   "texto": "Sexta partida. Menos de veinte jugadas.",
+   "oido": "Sexta partida. Menos de 20 jugadas.",
+   "desde": 63.39,
+   "hasta": 66.22
+  },
+  {
+   "id": "f18",
+   "texto": "Kasparov abandona.",
+   "oido": "Kasparov abandona.",
+   "desde": 66.99000000000001,
+   "hasta": 68.24
+  },
+  {
+   "id": "f19",
+   "texto": "Por primera vez, una máquina le gana un match al campeón del mundo.",
+   "oido": "Por primera vez, una máquina le gana un match al campeón del mundo.",
+   "desde": 68.83,
+   "hasta": 72.7
+  },
+  {
+   "id": "f20",
+   "texto": "Dos mil dieciséis. Seúl.",
+   "oido": "2016. Seúl.",
+   "desde": 74.43,
+   "hasta": 76.6
+  },
+  {
+   "id": "f21",
+   "texto": "Otra máquina le gana cuatro partidas de cinco a uno de los mejores jugadores de Go del mundo.",
+   "oido": "Otra máquina le gana cuatro partidas de cinco a uno de los mejores jugadores de Go del mundo.",
+   "desde": 77.11,
+   "hasta": 81.88
+  },
+  {
+   "id": "f22",
+   "texto": "Con una jugada que casi ningún profesional hubiera pensado.",
+   "oido": "Con una jugada que casi ningún profesional hubiera pensado.",
+   "desde": 82.41,
+   "hasta": 85.86
+  },
+  {
+   "id": "f23",
+   "texto": "Hoy, cualquiera le habla a una máquina. Y la máquina contesta.",
+   "oido": "Hoy, cualquiera le habla a una máquina. Y la máquina contesta.",
+   "desde": 87.71000000000001,
+   "hasta": 91.84
+  },
+  {
+   "id": "f24",
+   "texto": "Y este documental, no lo editó nadie.",
+   "oido": "Y este documental no lo editó nadie.",
+   "desde": 92.87,
+   "hasta": 96.08
+  },
+  {
+   "id": "f25",
+   "texto": "Lo hizo una inteligencia artificial.",
+   "oido": "Lo hizo una inteligencia artificial.",
+   "desde": 96.03,
+   "hasta": 99.86
+  }
+ ]
+}

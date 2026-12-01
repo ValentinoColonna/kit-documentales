@@ -1,0 +1,9 @@
+En esta carpeta hay un molde de documental hecho con código (Remotion). Leé el README.md.
+
+Dejalo andando:
+- Instalá lo que falte para que funcione: las dependencias del proyecto, FFmpeg y Whisper para sacar el momento de cada palabra de la voz. Si mi computadora no es una Mac con chip Apple, cambiá mlx-whisper por otro Whisper que ande en ella.
+- Instalá también las skills oficiales de Remotion para Claude, adentro de esta carpeta.
+- No toques nada fuera de esta carpeta y no me pidas cuentas ni tarjetas.
+- Para probar, sacá un solo cuadro del documental de ejemplo y mostrámelo.
+
+Al terminar, decime en dos líneas qué instalaste y cuánto ocupa.

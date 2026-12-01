@@ -1,0 +1,25 @@
+Quiero un video narrado corto, de un minuto y medio (un documental, la historia de mi negocio, el lanzamiento de un producto o un video explicativo), sobre este tema:
+
+[TU TEMA. Por ejemplo: «cómo llegó el hombre a la Luna, con el suspenso de los últimos segundos antes de tocar el suelo»]
+
+Que tenga tensión y se vea profesional, como los videos de las plataformas.
+
+Usá el molde de esta carpeta como base (leé el README.md): la misma mesa de madera, una sola cámara que viaja por la mesa, fotos que caen, textos que se escriben a máquina, círculos y tachaduras en rojo, sellos, años grandes, hilo rojo entre las cosas. La misma manera de sincronizar todo con la voz, y la música y los efectos hechos por código. Lo que cambia es la historia y lo que hay sobre la mesa.
+
+Vamos en tres paradas. En cada una frenás y esperás mi OK.
+
+PARADA 1 · EL GUION
+- Entre 20 y 25 frases cortas, de 5 a 12 palabras. Cada una arranca con una fecha o con una acción.
+- Cada dato con su fuente al lado. Si dos fuentes no coinciden, avisame. Nada inventado.
+- Que haya un momento de suspenso y que se resuelva.
+- Las dos últimas frases son estas: «Y este documental no lo editó nadie. Lo hizo una inteligencia artificial.»
+
+PARADA 2 · FOTOS Y VOZ
+- Hacé la lista de fotos que necesitás. Solo de dominio público o con licencia libre, con autor y licencia de cada una. Mostrámela antes de bajar nada.
+- Dejame en un archivo el texto para pegar en el generador de voz, con las pausas marcadas así: <break time="1.0s" />.
+
+PARADA 3 · EL DOCUMENTAL
+- Cuando te pase la voz, primero la tabla de golpes: para cada frase, lo único que se ve y el efecto que cae en qué palabra.
+- Después armalo. Una sola cosa iluminada por vez. Cada efecto cae en la palabra que lo nombra. Nada aparece dos veces. Letras grandes.
+- Antes de mostrármelo, sacá un cuadro del medio de cada movimiento de cámara y revisalo vos. Si algo se tapa o queda fuera de cuadro, arreglalo.
+- Al final, los créditos de las fotos y de la voz.

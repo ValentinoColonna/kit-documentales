@@ -1,0 +1,30 @@
+El documental anda, pero quiero que se vea como uno de plataforma: bien cinematográfico y producido. No cambies la voz, el guion ni el estilo de la mesa. Retocá esto:
+
+LA LUZ
+- Que la mesa no esté iluminada pareja: una luz cálida de lámpara, arriba a la izquierda, y los bordes más oscuros.
+- En cada año grande, un golpe de luz cortito, como un flash.
+- En los años tristes o de silencio, la imagen más fría y apagada.
+
+EL FOCO
+- Lo que no es protagonista, además de oscuro, un poco desenfocado. Como una cámara con poca profundidad de campo.
+- Unas motas grandes y borrosas delante de la cámara, que se muevan más rápido que la mesa.
+- Cuando la cámara viaja rápido, un poco de desenfoque de movimiento. Barato: que no tarde mucho más en armarse.
+
+EL PRINCIPIO Y EL FINAL
+- Que arranque en negro y se encienda la lámpara, con dos parpadeos.
+- Al final, la última frase de la voz escrita grande en el centro, y los créditos más grandes, con dos segundos más para leerlos.
+
+LO QUE SE LEE
+- Ningún texto chico: los rótulos y subtítulos tienen que leerse en un celular.
+- Si una foto no es de la época de la que habla la voz, que el rótulo diga de cuándo es.
+- Que el texto que se escribe a máquina termine antes de que la voz diga la palabra que se marca.
+- Revisá cada dato escrito en pantalla contra su fuente.
+
+EL SONIDO
+- Las teclas de la máquina más bajas y variadas, y la campanita al terminar cada renglón.
+- Un silencio de un cuarto de segundo justo antes de los golpes más fuertes.
+- Aire en cada viaje de la cámara, y un grave profundo debajo de cada golpe.
+- La música, que baje un poco cuando habla la voz.
+- Todo a −14 LUFS, el volumen de YouTube, sin que sature.
+
+Antes de mostrármelo, sacá un cuadro del medio de cada movimiento de cámara y de cada momento fuerte, revisalos vos, y decime qué cambiaste y qué no pudiste ver ni escuchar.
